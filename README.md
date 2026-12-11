@@ -1,169 +1,91 @@
-# Hi, I'm Mario A. K. 👋
+# Hi, I'm Mario 🌿
 
-**Data & AI Enthusiast · Citizen Scientist · Privacy Advocate · Aspiring Computational Biology Researcher**
+**Master Data Steward · AI-assisted Developer · Citizen Scientist**
 
-Welcome to my corner of GitHub! I'm exploring the intersection of **data, programming, biology, and open science**, building practical skills through independent learning, hands-on projects, and citizen-science contributions.
+📍 Greece · Healthcare data, independent software projects and a soft spot for cats.
 
-My background spans **AI data services, data quality auditing, customer success, and technical support**, including PII annotation, GDPR-aligned data handling, and AI response evaluation.
+I work with healthcare master data for a living. Outside work, I build small applications, experiment with AI agents, make browser games and read about things I don't quite understand yet (usually something involving the brain or physics).
 
-I'm now channeling that experience into programming, data analysis, and scientific computing — one experiment, one project, and one commit at a time.
+GitHub is where I keep my projects and experiments. Some are practical, some are fairly ambitious, and some exist simply because I wanted to see whether I could make them work.
 
-I don't have a computer science degree, and I'm not going to pretend otherwise. I believe in learning by doing, asking questions, documenting what I discover, and being honest about what I still need to learn.
+## 🌱 Work and research
 
----
+I'm currently a freelance Data Steward at Veeva Systems, working with healthcare professional (HCP) and healthcare organisation (HCO) master data. My day-to-day work involves researching public records, validating identities and affiliations, resolving conflicting information and assessing the reliability of evidence.
 
-### 🔬 Citizen Science & Open Research
+I've also worked on AI response evaluation, RLHF/RLAIF, linguistic quality assurance, data annotation and auditing. More recently, I've been involved in open-source intelligence (OSINT) research and politically exposed person (PEP) verification.
 
-I believe meaningful scientific contributions aren't limited to professional researchers. Through citizen-science platforms, I'm able to contribute to real research while learning more about the systems I'm passionate about.
+My professional interests include master data management, entity resolution, information retrieval and the quality of the data used to train AI systems.
 
-**🧬 [Folding@home](https://foldingathome.org)**
+## 🍃 Building with AI
 
-Contributing computing power to distributed scientific research involving protein dynamics and disease-related biological processes.
+AI is a central part of how I develop software. I work with coding agents, language models, APIs and retrieval systems, and I'm particularly interested in what happens when these tools are applied to research and data-intensive workflows.
 
-- 🧪 **2,434,973 points** earned
-- 🔬 **139 work units** completed
-- 🏆 **Rank #257,836** — Top 300K ranked donor
+I didn't come into programming through a computer science degree. A lot of my technical education comes from building something, inspecting how it works, breaking it and figuring out how to fix it. I use AI-assisted development openly, and I'm still developing my own understanding of the code and systems behind my projects.
 
-**🧠 [Stall Catchers](https://stallcatchers.com)**
+At the moment, I'm particularly interested in agentic workflows, retrieval-augmented generation (RAG), automated data validation and the evaluation of language model outputs.
 
-Helping researchers investigate blood flow in the brain by analysing microscopy videos, contributing to research into Alzheimer's disease and related questions.
+## 🐈 A few personal projects
 
-These projects helped spark my interest in **computational biology, neuroscience, and scientific computing**. They also remind me that small contributions, accumulated across a community, can support something much bigger than any individual.
+| Project | What it is |
+| :--- | :--- |
+| **Wuji Wiki** | A writing and worldbuilding workspace for manuscripts, fictional universes and research notes. |
+| **Browser game experiments** | Three.js projects involving 3D environments, character animation and stylised graphics. |
+| **Data quality tools** | Personal prototypes for structured data validation, evidence assessment and research workflows. |
 
----
+These are at different stages of development. Some are working applications, others are prototypes or ongoing experiments.
 
-### 💻 My Learning Journey
+[Browse my public repositories →](https://github.com/onyxtide?tab=repositories)
 
-I'm building a practical foundation in programming, Linux systems, data analysis, and privacy-focused technology.
+## 🛠️ My toolbox
 
-**Programming & Data**
+A selection of technologies I've used or am currently exploring in my projects:
 
-- 🐍 **Python** — My primary language for scripting, automation, data analysis, and exploring computational biology.
-- 🧮 **Scientific computing** — Developing the foundations needed to work with biological and research datasets.
-- 🐙 **Git & GitHub** — Version control, project documentation, experimentation, and learning in public.
+![Python](https://img.shields.io/badge/Python-506F61?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-E7CC8F?style=flat-square&logo=javascript&logoColor=252F29)
+![TypeScript](https://img.shields.io/badge/TypeScript-7395A1?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-506F61?style=flat-square&logo=react&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-354B40?style=flat-square&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-738E69?style=flat-square&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-E7CC8F?style=flat-square&logo=firebase&logoColor=252F29)
+![Git](https://img.shields.io/badge/Git-BE806C?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-354B40?style=flat-square&logo=linux&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-506F61?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs_%26_AI_Agents-738E69?style=flat-square)
 
-**Linux & Systems**
+I also experiment with self-hosted services, Linux server administration and integrating different AI model providers into my own applications.
 
-- 🐧 **Ubuntu Linux** — My daily-driver operating system.
-- ⚙️ **System administration** — Hands-on practice with systemd services, package management, networking, firewall configuration, and troubleshooting.
+## 🔬 Science, mostly out of curiosity
 
-**Privacy & Decentralised Networking**
+I've contributed to [Folding@home](https://foldingathome.org), a distributed computing project studying protein dynamics and disease-related biological processes. My contributions have exceeded **2.4 million points and 139 completed work units** (historical milestones).
 
-- 🧅 **Tor** — Familiar with onion routing, Tor Browser, and onion services.
-- 🟣 **I2P** — Running i2pd and exploring I2P eepsites through local proxy configurations.
-- 🔒 **Privacy tools** — Exploring encrypted DNS, privacy-focused browsing, and network-level privacy.
-- 💰 **Monero** — Using the Feather wallet and learning about privacy-oriented cryptocurrency infrastructure.
+I've also participated in [Stall Catchers](https://stallcatchers.com), where volunteers analyse microscopy footage to help researchers study cerebral blood flow in the context of Alzheimer's disease.
 
-I approach these technologies as both a learner and a curious user: experimenting, researching how things work, and building a better understanding of the underlying systems.
+The subjects I'd like to study more seriously are computational biology, connectomics, neuroimaging and machine learning in medicine. I'm also interested in the mathematics behind machine learning and quantum mechanics.
 
-> This GitHub profile documents my learning in public. Expect practice repositories, experiments, guided projects, notes, and progressively more independent work as my skills develop.
+I volunteer with [Metabook](https://metabook.gr) on library data and content quality. Books and data cleaning turn out to be a rather good combination.
 
----
+## 📊 GitHub activity
 
-### 🧪 Where Data Meets Science
+![GitHub statistics](https://github-stats-extended.vercel.app/api?username=onyxtide&show_icons=true&hide_border=true&bg_color=182823&title_color=E7CC8F&text_color=E7EBDD&icon_color=9CBF98)
 
-My long-term interests lie at the intersection of **computational biology, neuroscience, and machine learning**.
+![Contribution streak](https://streak-stats.demolab.com/?user=onyxtide&hide_border=true&background=182823&ring=9CBF98&fire=E7CC8F&currStreakLabel=E7CC8F&sideLabels=E7EBDD&dates=B2C4AE&currStreakNum=E7EBDD&sideNums=E7EBDD)
 
-I'm particularly interested in:
+## ☕ Away from the keyboard
 
-- 🧠 **Connectomics** — Understanding how neural circuits are organised and connected.
-- 🩻 **Neuroimaging** — Exploring computational approaches to analysing brain imaging data.
-- 🧬 **Computational biology** — Using programming and data analysis to investigate biological systems.
-- 🤖 **Machine learning in medicine** — Exploring how computational methods can support biomedical research and healthcare.
-- 🌍 **Open science** — Supporting accessible research, reproducible workflows, and collaborative scientific discovery.
+I'm a native Greek speaker with C2 English proficiency, and I study Mandarin Chinese and Spanish in my spare time. I have a background in classical piano, accordion and vocal performance.
 
-For now, my priority is to strengthen my programming and analytical foundations, develop meaningful projects, and learn from the scientific and open-source communities.
+I'm also a gouache painter, a book collector, a gamer and a longtime Studio Ghibli admirer. I care about digital privacy, user autonomy, open-source software and open science. My experiments with Tor, I2P and Linux networking grew out of that interest.
 
----
+## Support my work
 
-### 🌍 A Little More About Me
+If you've enjoyed one of my projects and would like to help me spend a little more time on it, you can support my work here. Suggestions, bug reports and feedback are welcome too.
 
-- 🇬🇷 Based in Greece; native Greek speaker.
-- 🇬🇧 C2 English proficiency, with Cambridge and Michigan certifications.
-- 🗣️ Learning Mandarin Chinese and Spanish.
-- 🎨 Gouache painter and Studio Ghibli enthusiast.
-- 🎹 Background in classical piano, accordion, and vocal performance at the Music School of Pallini.
-- 🔐 Interested in digital privacy, open-source software, and user autonomy.
+[![Ko-fi](https://img.shields.io/badge/Buy_me_a_coffee-Ko--fi-738E69?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/H2H51ZJN59)
+[![PayPal](https://img.shields.io/badge/Support-PayPal-506F61?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.biz/marioathanasiou)
 
-**Professional background**
+## Elsewhere
 
-- **AI Data Annotation & Auditing** — iMerit
-- **Customer Success** — Plum
-- **Technical Support** — Microsoft / Movate
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-506F61?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mario-athanasiou)
+[![Instagram](https://img.shields.io/badge/Instagram-BE806C?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/mariokade.official)
 
-My experience working with data quality, language, technology, and people continues to influence how I approach research, programming, and problem-solving.
-
----
-
-### ❤️ Support My Journey
-
-I'm working toward greater financial stability while continuing to learn, build projects, and contribute to open science.
-
-If you find something useful here — a project, a research note, an experiment, or an idea — and would like to support my journey, **your contribution genuinely helps me dedicate more time to learning and creating**.
-
-There's absolutely no obligation. A ⭐ on a repository, sharing my work, contributing an idea, or simply saying hello is just as welcome.
-
-#### 💙 Support via PayPal or Ko-fi
-
-[![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.biz/marioathanasiou)
-
-[![Support via Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/H2H51ZJN59)
-
-
-#### ₿ Support via Cryptocurrency
-
-If you prefer cryptocurrency, you can use the addresses below.
-
-<details>
-<summary>₿ Bitcoin (BTC)</summary>
-
-```text
-bc1q5n5kg806qmg30qqjnjqy5sf3j0mg4cp29yspae
-```
-
-</details>
-
-<details>
-<summary>◆ Ethereum (ETH)</summary>
-
-```text
-0xf0cC4cC787115cB77d007e7Fc910c1E14A31A1BF
-```
-
-</details>
-
-<details>
-<summary>◎ Solana (SOL)</summary>
-
-```text
-5mRNfXE51wKZd5Z19aM9ueUtfHpKJq6rNeTsPWhApAjM
-```
-
-</details>
-
-<details>
-<summary>ɱ Monero (XMR)</summary>
-
-```text
-43Se7Byx5sVUtgbXWbSDPTB87GNZq4Qi5gMQPK2MLd5vhyhVhxwyEkjiYbLrKK1uNkHt5JCpNt4HhGN2q8k3GpQ4UuxQ2q4
-```
-
-</details>
-
-For **IRIS or bank transfer**, please contact me privately for the relevant details.
-
-Every contribution helps me keep learning, experimenting, and participating in the communities that inspire me. Thank you for being part of the journey. ❤️
-
----
-
-### 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mario-athanasiou)
-
-- 📧 **Email:** [mario.athanasiou.official@gmail.com](mailto:mario.athanasiou.official@gmail.com)
-- 🔐 **Privacy-focused email:** [venusxmercury@protonmail.com](mailto:venusxmercury@protonmail.com)
-- 📸 **Instagram:** [@mariokade.official](https://instagram.com/mariokade.official)
-
-I'm always happy to connect with fellow learners, citizen scientists, open-source contributors, and people interested in the intersection of technology and science.
-
-**Thanks for stopping by!** 🚀
+*Thanks for visiting. Feel free to look around.* 🌱
