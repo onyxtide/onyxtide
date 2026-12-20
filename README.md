@@ -1,44 +1,46 @@
 # Hi, I'm Mario 🌿
 
-**Master Data Steward · AI-assisted Developer · Citizen Scientist**
+**Master Data Steward · AI-assisted Builder · Citizen Scientist** · 📍 Greece
 
-📍 Greece · Healthcare data, independent software projects and a soft spot for cats.
+I work with healthcare master data by day. Outside work, I build practical tools, browser extensions and cozy games with AI, mostly driven by curiosity about data quality, languages, neuroscience and cats.
 
-I work with healthcare master data for a living. Outside work, I build small applications, experiment with AI agents, make browser games and read about things I don't quite understand yet (usually something involving the brain or physics).
+---
 
-GitHub is where I keep my projects and experiments. Some are practical, some are fairly ambitious, and some exist simply because I wanted to see whether I could make them work.
+## 🌱 About me
 
-## 🌱 Work and research
+- **Work:** Freelance Data Steward at Veeva Systems working with healthcare professional (HCP) and organisation (HCO) master data, entity resolution and evidence validation, plus a background in AI evaluation (RLHF/RLAIF), linguistic QA and OSINT/PEP verification.
+- **How I build:** Self-taught and openly AI-assisted. I learn by building things, inspecting how they work, breaking them and fixing them, especially around agentic workflows, retrieval, data validation and language tools.
+- **Citizen science & volunteering:** Contributed **2.4M+ points and 139 work units** to [Folding@home](https://foldingathome.org), participated in [Stall Catchers](https://stallcatchers.com), and volunteer on library data quality at [Metabook](https://metabook.gr). Interested in computational biology, connectomics and ML in medicine.
+- **Away from the keyboard:** Native Greek & C2 English, studying Mandarin and Spanish · classical piano, accordion & vocals · gouache painting, books, Studio Ghibli and cats.
 
-I'm currently a freelance Data Steward at Veeva Systems, working with healthcare professional (HCP) and healthcare organisation (HCO) master data. My day-to-day work involves researching public records, validating identities and affiliations, resolving conflicting information and assessing the reliability of evidence.
+## 📦 Repositories
 
-I've also worked on AI response evaluation, RLHF/RLAIF, linguistic quality assurance, data annotation and auditing. More recently, I've been involved in open-source intelligence (OSINT) research and politically exposed person (PEP) verification.
+| Repository | What it does | Stack |
+| :--- | :--- | :--- |
+| **[Subtwin](https://github.com/onyxtide/Subtwin)** | Dual-subtitle extension for YouTube, Netflix, Crunchyroll, Prime Video, Disney+, Vimeo & bilibili, with on-screen OCR, word cards and BYO AI providers ([Chrome Web Store](https://chromewebstore.google.com/detail/subtwin-dual-subtitles-fo/pbgldknkmfeajmkpiciobbjaokcieamd)). | JavaScript · Chrome Extension |
+| **[diavgeia-research](https://github.com/onyxtide/diavgeia-research)** | Independent read-only client and 9-tool MCP server for searching Greek public decisions (Διαύγεια) with combined filters and ADA history. | JavaScript · MCP |
+| **[deepl-translator](https://github.com/onyxtide/deepl-translator)** | Local web app for translating, improving and correcting articles & documents (`.txt`, `.md`, `.docx`, `.pdf`) with the DeepL free API, glossaries and quota tracking. | JavaScript · DeepL API |
+| **[tavily-headless](https://github.com/onyxtide/tavily-headless)** | Headless Python client and self-contained web UI for raw Tavily Search, Extract, Research, Crawl and Map with zero AI post-processing. | Python · HTML |
 
-My professional interests include master data management, entity resolution, information retrieval and the quality of the data used to train AI systems.
+Also on GitHub: [Python_Exercises](https://github.com/onyxtide/Python_Exercises) (learning notes) · [Browse all public repositories →](https://github.com/onyxtide?tab=repositories)
 
-## 🍃 Building with AI
+## 🐈 Vibecoded game: Cookie Dot
 
-AI is a central part of how I develop software. I work with coding agents, language models, APIs and retrieval systems, and I'm particularly interested in what happens when these tools are applied to research and data-intensive workflows.
+A cozy low-poly 3D cat adventure playable right in your desktop browser: wander the meadow, woods and lake of Whisker Vale, find your three zoomie kittens, face the Grumble King and earn the crown. No install or account needed.
 
-I didn't come into programming through a computer science degree. A lot of my technical education comes from building something, inspecting how it works, breaking it and figuring out how to fix it. I use AI-assisted development openly, and I'm still developing my own understanding of the code and systems behind my projects.
+[![Play Cookie Dot](https://img.shields.io/badge/Play_Cookie_Dot-OpenGame-738E69?style=for-the-badge)](https://opengame.io/@notsupermario/cookie-dot)
 
-At the moment, I'm particularly interested in agentic workflows, retrieval-augmented generation (RAG), automated data validation and the evaluation of language model outputs.
+## 🔓 Open AI & digital autonomy
 
-## 🐈 A few personal projects
+I care about open science, open-source software, user autonomy and digital privacy, which also sparked my experiments with Tor, I2P and self-hosted Linux setups.
 
-| Project | What it is |
-| :--- | :--- |
-| **Wuji Wiki** | A writing and worldbuilding workspace for manuscripts, fictional universes and research notes. |
-| **Browser game experiments** | Three.js projects involving 3D environments, character animation and stylised graphics. |
-| **Data quality tools** | Personal prototypes for structured data validation, evidence assessment and research workflows. |
+<a href="https://dumpclaude.com/badge/24ee1c9023f5">
+  <img src="https://dumpclaude.com/badge/24ee1c9023f5/preview.png" width="120" alt="I dumped Claude badge #24ee1c9023f5">
+</a>
 
-These are at different stages of development. Some are working applications, others are prototypes or ongoing experiments.
+**[I dumped Claude · Keep AI research open (`#24ee1c9023f5`) →](https://dumpclaude.com/badge/24ee1c9023f5)**
 
-[Browse my public repositories →](https://github.com/onyxtide?tab=repositories)
-
-## 🛠️ My toolbox
-
-A selection of technologies I've used or am currently exploring in my projects:
+## 🛠️ Toolbox
 
 ![Python](https://img.shields.io/badge/Python-506F61?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-E7CC8F?style=flat-square&logo=javascript&logoColor=252F29)
@@ -52,40 +54,17 @@ A selection of technologies I've used or am currently exploring in my projects:
 ![REST APIs](https://img.shields.io/badge/REST_APIs-506F61?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs_%26_AI_Agents-738E69?style=flat-square)
 
-I also experiment with self-hosted services, Linux server administration and integrating different AI model providers into my own applications.
-
-## 🔬 Science, mostly out of curiosity
-
-I've contributed to [Folding@home](https://foldingathome.org), a distributed computing project studying protein dynamics and disease-related biological processes. My contributions have exceeded **2.4 million points and 139 completed work units** (historical milestones).
-
-I've also participated in [Stall Catchers](https://stallcatchers.com), where volunteers analyse microscopy footage to help researchers study cerebral blood flow in the context of Alzheimer's disease.
-
-The subjects I'd like to study more seriously are computational biology, connectomics, neuroimaging and machine learning in medicine. I'm also interested in the mathematics behind machine learning and quantum mechanics.
-
-I volunteer with [Metabook](https://metabook.gr) on library data and content quality. Books and data cleaning turn out to be a rather good combination.
-
 ## 📊 GitHub activity
-
-![GitHub statistics](https://github-stats-extended.vercel.app/api?username=onyxtide&show_icons=true&hide_border=true&bg_color=182823&title_color=E7CC8F&text_color=E7EBDD&icon_color=9CBF98)
 
 ![Contribution streak](https://streak-stats.demolab.com/?user=onyxtide&hide_border=true&background=182823&ring=9CBF98&fire=E7CC8F&currStreakLabel=E7CC8F&sideLabels=E7EBDD&dates=B2C4AE&currStreakNum=E7EBDD&sideNums=E7EBDD)
 
-## ☕ Away from the keyboard
+## ☕ Connect & support
 
-I'm a native Greek speaker with C2 English proficiency, and I study Mandarin Chinese and Spanish in my spare time. I have a background in classical piano, accordion and vocal performance.
-
-I'm also a gouache painter, a book collector, a gamer and a longtime Studio Ghibli admirer. I care about digital privacy, user autonomy, open-source software and open science. My experiments with Tor, I2P and Linux networking grew out of that interest.
-
-## Support my work
-
-If you've enjoyed one of my projects and would like to help me spend a little more time on it, you can support my work here. Suggestions, bug reports and feedback are welcome too.
-
-[![Ko-fi](https://img.shields.io/badge/Buy_me_a_coffee-Ko--fi-738E69?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/H2H51ZJN59)
-[![PayPal](https://img.shields.io/badge/Support-PayPal-506F61?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.biz/marioathanasiou)
-
-## Elsewhere
+Suggestions, bug reports and feedback are always welcome. If one of my projects helped you out, you can also support my work below.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-506F61?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mario-athanasiou)
 [![Instagram](https://img.shields.io/badge/Instagram-BE806C?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/mariokade.official)
+[![Ko-fi](https://img.shields.io/badge/Buy_me_a_coffee-Ko--fi-738E69?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/H2H51ZJN59)
+[![PayPal](https://img.shields.io/badge/Support-PayPal-506F61?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.biz/marioathanasiou)
 
 *Thanks for visiting. Feel free to look around.* 🌱
