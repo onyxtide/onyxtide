@@ -30,16 +30,6 @@ A cozy low-poly 3D cat adventure playable right in your desktop browser: wander 
 
 [![Play Cookie Dot](https://img.shields.io/badge/Play_Cookie_Dot-OpenGame-738E69?style=for-the-badge)](https://opengame.io/@notsupermario/cookie-dot)
 
-## 🔓 Open AI & digital autonomy
-
-I care about open science, open-source software, user autonomy and digital privacy, which also sparked my experiments with Tor, I2P and self-hosted Linux setups.
-
-<a href="https://dumpclaude.com/badge/24ee1c9023f5">
-  <img src="https://dumpclaude.com/badge/24ee1c9023f5/preview.png" width="120" alt="I dumped Claude badge #24ee1c9023f5">
-</a>
-
-**[I dumped Claude · Keep AI research open (`#24ee1c9023f5`) →](https://dumpclaude.com/badge/24ee1c9023f5)**
-
 ## 🛠️ Toolbox
 
 ![Python](https://img.shields.io/badge/Python-506F61?style=flat-square&logo=python&logoColor=white)
